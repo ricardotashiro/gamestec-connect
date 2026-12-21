@@ -1,0 +1,12 @@
+# Esta vitrine contém exclusivamente conteúdo público.
+# Não adicionar fontes, builds, instaladores, backups ou dados de clientes.
+/*
+!/.gitignore
+!/README.md
+!/assets/
+!/screenshots/
+/assets/*
+!/assets/logo-claro.png
+!/assets/logo-escuro.png
+/screenshots/*
+!/screenshots/*.png
