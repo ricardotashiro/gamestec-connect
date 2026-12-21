@@ -1,9 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-escuro.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/logo-claro.png">
-    <img src="assets/logo-claro.png" alt="GamesTec Connect" width="420">
-  </picture>
+  <img src="assets/logo-escuro.png#gh-dark-mode-only" alt="GamesTec Connect" width="420">
+  <img src="assets/logo-claro.png#gh-light-mode-only" alt="GamesTec Connect" width="420">
 </p>
 
 <h1 align="center">GamesTec Connect — Atendimento Omnichannel, CRM e Automação</h1>
